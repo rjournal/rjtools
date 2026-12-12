@@ -300,6 +300,21 @@ STP_{\textit{parity loss}} = \sum_{i \in \{a, b, ...\}} \Big|\ln \Big(\frac{STP_
 both html and pdf outputs.</p>
 </div>
 <div class="section level2">
+<h2 id="sections">Sections<a class="anchor" aria-label="anchor" href="#sections"></a>
+</h2>
+<p>To refer to a section, give the heading a label and use the label in
+<code>\@ref()</code>, without a prefix:</p>
+<pre><code># Introduction {#intro}
+
+## Existing software {#software}
+
+As described in Section \@ref(software), ...</code></pre>
+<p>The reference shows the section number (here 1.1) and links to the
+section, in both html and pdf outputs. Only the first two heading levels
+(<code>#</code> and <code>##</code>) are numbered, so only these can be
+referred to by number.</p>
+</div>
+<div class="section level2">
 <h2 id="citations">Citations<a class="anchor" aria-label="anchor" href="#citations"></a>
 </h2>
 <p>The citation style will be added during the building process and you
@@ -364,7 +379,8 @@ follow:</p>
 <li>change output formats to <code><a href="../reference/rjournal_article.html">rjtools::rjournal_article</a></code> to
 switch to the new style,</li>
 <li>remove any latex specific functionality,</li>
-<li>change figure, table references to <code>\@ref()</code> and</li>
+<li>change figure, table and section references to <code>\@ref()</code>
+and</li>
 <li>add the <code>rjournal.csl</code> and <code>rjournal.css</code>
 template files to your folder, updating YAML to utilise them, and</li>
 <li>set the reference to the <code>.bib</code> in the YAML.</li>
