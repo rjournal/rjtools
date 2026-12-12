@@ -186,6 +186,20 @@ STP_{\textit{parity loss}} = \sum_{i \in \{a, b, ...\}} \Big|\ln \Big(\frac{STP_
 
 Both equations will be numbered, and referenced with  `\@ref(eq:parityLoss2)`. So you can link to the equation in both html and pdf outputs.
 
+# Sections
+
+To refer to a section, give the heading a label and use the label in `\@ref()`, without a prefix:
+
+```
+# Introduction {#intro}
+
+## Existing software {#software}
+
+As described in Section \@ref(software), ...
+```
+
+The reference shows the section number (here 1.1) and links to the section, in both html and pdf outputs. Only the first two heading levels (`#` and `##`) are numbered, so only these can be referred to by number.
+
 # Citations
 
 The citation style will be added during the building process and you can find the csl file [here](https://github.com/rjournal/rjtools/blob/main/inst/rjournal.csl). This style adopts a "capitalize-first" text case on title, which means it will capitalise the first word, including the one after the colon, and use lowercase for the rest. If you would like to preserve the text case of the title in the reference, wrap the word with curly braces. A common example of this is to preserve the lowercase R package name: 
@@ -238,7 +252,7 @@ If you are already writing your articles using Rmarkdown, and have written your 
 
 1. change output formats to `rjtools::rjournal_article` to switch to the new style, 
 2. remove any latex specific functionality, 
-3. change figure, table references to `\@ref()` and 
+3. change figure, table and section references to `\@ref()` and
 4. add the `rjournal.csl` and `rjournal.css` template files to your folder, updating YAML to utilise them, and 
 5. set the reference to the `.bib` in the YAML.
 

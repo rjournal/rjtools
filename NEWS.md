@@ -2,6 +2,7 @@
 
 * This error fixed - checks.html:160:65 (checks.Rd:117): Warning: trimming empty <span>
 * Section cross-references with `\@ref()` in the PDF no longer include the hidden article (chapter) number, e.g. "2.1.2" for section 1.2 (#145).
+* Section cross-references with `\@ref()` in the HTML now show the section number instead of "??" (#145).
 
 # rjtools 1.0.20
 
