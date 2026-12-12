@@ -111,6 +111,10 @@
 \usepackage{titletoc}
 \titleformat{\section}   {\normalfont\large\bfseries}{\arabic{section}}{1em}{}
 \titleformat{\subsection}{\normalfont\normalsize\bfseries}{\arabic{section}.\arabic{subsection}}{0.5em}{}
+% Make cross-references match the printed numbers: in the report class
+% \thesection includes the chapter (article) number, which is not printed.
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
 \titlecontents{chapter}   [0em]{}{}{}{\titlerule*[1em]{.}\contentspage}
 
 % Article layout ---------------------------------------------------------------

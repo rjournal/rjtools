@@ -1,0 +1,22 @@
+---
+title: "Tiny"
+date: "2026-12-12"
+abstract: >
+  A tiny article.
+author:
+  - name: A Author
+    affiliation: A University
+    address: Somewhere
+    email: a@example.org
+output:
+  rjtools::rjournal_article:
+    self_contained: no
+---
+
+# Introduction {#intro}
+
+See Section \@ref(sec-1).
+
+## Existing software {#sec-1}
+
+Some text.
